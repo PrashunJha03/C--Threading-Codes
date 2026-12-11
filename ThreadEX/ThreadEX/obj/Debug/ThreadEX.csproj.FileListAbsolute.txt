@@ -1,0 +1,7 @@
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\bin\Debug\ThreadEX.exe.config
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\bin\Debug\ThreadEX.exe
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\bin\Debug\ThreadEX.pdb
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\obj\Debug\ThreadEX.csproj.AssemblyReference.cache
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\obj\Debug\ThreadEX.csproj.CoreCompileInputs.cache
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\obj\Debug\ThreadEX.exe
+D:\DAC\Practise_August26\C#\ThreadEX\ThreadEX\obj\Debug\ThreadEX.pdb
